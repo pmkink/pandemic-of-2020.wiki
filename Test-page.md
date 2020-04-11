@@ -14,7 +14,7 @@ normalised 3 week data estimate:\((a,b,c)=(1424.1, 326.781, 0.1259)\)
 
 1 day increase estimate=<img src="https://render.githubusercontent.com/render/math?math=26.81\pm 5.466">(actual growth 30.35), days to inflection point=-11.38
 
-![](sloplot3wn9-5.png)
+![](https://github.com/pmkink/pandemic-of-2020/blob/master/docs/sloplot3wn9-5.png)
 
 # April 10
 
