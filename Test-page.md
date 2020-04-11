@@ -1,4 +1,4 @@
-**To avoid misunderstandings of the meaning of these forecasts, it should be emphasised that the only numbers used in the computations are daily reported cases.** No other information of any kind, however relevant, is used. No estimates, assumptions, comparisons with other outbreaks etc for any epidemiological parameters are accounted for, let alone the changing effects of countermeasures or other dynamic factors. 
+**To avoid misunderstandings of the meaning of these forecasts, it should be emphasised that the only numbers used in the computations are daily reported cases (and for the case of Slovenia also the daily number of tests performed).** No other information of any kind, however relevant, is used. No estimates, assumptions, comparisons with other outbreaks etc for any epidemiological parameters are accounted for, let alone the changing effects of countermeasures or other dynamic factors. 
 
 # April 11
 
