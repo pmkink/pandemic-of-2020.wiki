@@ -6,7 +6,7 @@
 
 normalised 3 week data estimate:\((a,b,c)=(1459.79, 401.749, 0.1235)\)
 
-1 day increase estimate=\(23.75\pm 5.057\)(actual growth ?), days to inflection point=-13.16
+1 day increase estimate=<img src="https://render.githubusercontent.com/render/math?math=23.75\pm 5.057">(actual growth ?), days to inflection point=-13.16
 percentage 83.6
 ![](https://github.com/pmkink/pandemic-of-2020/blob/master/docs/sloplot3w11-4.png)
 
@@ -48,7 +48,7 @@ normalised 3 week data estimate:\((a,b,c)=(1432.94, 271.388, 0.1223)\)
 
 normalised 3 week data estimate:<img src="https://render.githubusercontent.com/render/math?math=(a,b,c)=(1474.17, 254.641, 0.117)">
 
-1 day increase estimate=\(34.69\pm 8.381\)(actual growth 29.76), days to inflection point=-7.619
+1 day increase estimate=<img src="https://render.githubusercontent.com/render/math?math=31.57\pm34.69\pm 8.381">(actual growth 29.76), days to inflection point=-7.619
 
 
 
