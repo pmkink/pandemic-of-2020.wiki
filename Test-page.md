@@ -2,6 +2,29 @@ The graph for China.
 
 ![](https://github.com/petermkink/pandemic-of-2020/blob/master/docs/corona_kitajska.png)
 
-Slovenia April 9, normalised 3 week data estimate.
+# April 8
+
+**Slovenia:**
+
+normalised 3 week data estimate:\((a,b,c)=(1431.19, 298.725, 0.12388)\)
+
+1 day increase estimate=\(29.31\pm 6.2\)(actual growth 29.81), days to inflection point=-10.243
+
+# April 9
+
+**Slovenia:**
+
+normalised 3 week data estimate:\((a,b,c)=(1424.1, 326.781, 0.1259)\)
+
+1 day increase estimate=\(26.81\pm 5.466\)(actual growth 30.35), days to inflection point=-11.38
+
 ![](https://github.com/pmkink/pandemic-of-2020/blob/master/sloplot3wn9-5.png)
+
+# April 10
+
+**Slovenia:** 
+
+normalised 3 week data estimate:\((a,b,c)=(1437.99, 361.295, 0.1257)\)
+
+1 day increase estimate=\(25.08\pm 5.57\)(actual growth 23.7894), days to inflection point=-12.313
 
