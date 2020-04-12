@@ -1,14 +1,22 @@
 **To avoid misunderstandings of the meaning of these forecasts, it should be emphasised that the only numbers used in the computations are daily reported cases (and for the case of Slovenia also the daily number of tests performed).** No other information of any kind, however relevant, is used. No estimates, assumptions, comparisons with other outbreaks etc for any epidemiological parameters are accounted for, let alone the changing effects of countermeasures or other dynamic factors. 
 
+_April 12_
+
+**Slovenia:** 
+
+normalised 3 week data estimate:(a,b,c)=(1454.57, 435.759, 0.1213)
+
+1 day increase estimate=<img src="https://render.githubusercontent.com/render/math?math=22.11\pm 5.017">(actual growth ?), days to inflection point=-14.00
+
+![](https://github.com/pmkink/pandemic-of-2020/blob/master/docs/sloplot3w11-4.png)
+
 _April 11_
 
 **Slovenia:** 
 
 normalised 3 week data estimate:(a,b,c)=(1459.79, 401.749, 0.1235)
 
-1 day increase estimate=<img src="https://render.githubusercontent.com/render/math?math=23.75\pm 5.057">(actual growth ?), days to inflection point=-13.16
-
-![](https://github.com/pmkink/pandemic-of-2020/blob/master/docs/sloplot3w11-4.png)
+1 day increase estimate=<img src="https://render.githubusercontent.com/render/math?math=23.75\pm 5.057">(actual growth 30.65), days to inflection point=-13.16
 
 _April 10_
 
